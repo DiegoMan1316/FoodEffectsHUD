@@ -1,2 +1,1 @@
-# FoodEffectsHUD
-Fallout 76 HUD mod: food/drink buffs, world events, Infestation (horde) detector, weapon condition, carry weight, S.P.E.C.I.A.L. panel. Scaleform/AS3, loaded via HUD Mod Loader.
+C:\Users\Admin\Documents\kimi\tasks\2026-11-03\21-10-10-3d22b366\github_README.md
